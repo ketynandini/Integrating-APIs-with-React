@@ -1,0 +1,76 @@
+.user-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.user-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3498db, #9b59b6);
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.user-info p {
+  color: #666;
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.user-email {
+  color: #3498db !important;
+}
+.user-phone {
+  color: #2ecc71 !important;
+}
+.user-website {
+  color: #9b59b6 !important;
+}
+.user-company {
+  color: #e67e22 !important;
+}
+.user-city {
+  color: #95a5a6 !important;
+}
+
+.user-id {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #f0f0f0;
+  color: #aaa;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
